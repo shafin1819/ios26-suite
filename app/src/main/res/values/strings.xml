@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">iOS 26 Suite</string>
+    <string name="customizer_label">iOS Customizer</string>
+    <string name="a11y_label">iOS Suite System Gestures</string>
+    <string name="a11y_description">Lets the suite lock the screen, trigger Home, Back and Recents, read the foreground app for Recents, and place gesture overlays above other apps.</string>
+    <string name="notif_listener_label">iOS Suite Notifications</string>
+    <string name="device_admin_label">iOS Suite Lock Control</string>
+    <string name="device_admin_description">Allows the suite to lock the screen instantly.</string>
+</resources>
